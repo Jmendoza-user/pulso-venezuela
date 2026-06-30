@@ -1,0 +1,32 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next
+/out
+
+# production
+/build
+
+# env
+.env
+.env.*
+!.env.example
+
+# runtime data (NUNCA versionar datos reales ni fotos subidas)
+data/*.json
+data/*.jsonl
+data/reportes-img/
+# ...pero SI versionar los archivos de ejemplo (datos ficticios)
+!data/*.example.json
+!data/*.example.jsonl
+!data/.gitkeep
+
+# logs
+*.log
+npm-debug.log*
+
+# misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts.bak

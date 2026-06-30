@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* No escanear datos de runtime (JSONL de fichas, fotos subidas) — evita que
+   Tailwind v4 parsee data/ (puede crecer) y reviente la memoria del build. */
+@source not "../../data";
+@source not "../../public";
+
+@theme {
+  --font-display: var(--font-pulsove-display), 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-pulsove-body), 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b1220;
+  color: #e8edf5;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(59, 198, 224, 0.25);
+  color: #fff;
+}
